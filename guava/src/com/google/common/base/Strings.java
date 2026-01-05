@@ -147,7 +147,7 @@ public final class Strings {
    */
   @InlineMe(replacement = "string.repeat(count)")
   @InlineMeValidationDisabled("Java 11+ API only")
-  public static String repeat(String string, int count) {
+  public static String repeatString(String string, int count) {
     checkNotNull(string); // eager for GWT.
 
     if (count <= 1) {
