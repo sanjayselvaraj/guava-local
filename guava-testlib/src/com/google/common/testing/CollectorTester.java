@@ -159,7 +159,7 @@ public final class CollectorTester<
     return this;
   }
 
-  private void doExpectCollects(R expectedResult, List<T> inputs) {
+  private void doExpectCollects2(R expectedResult, List<T> inputs) {
     for (CollectStrategy scheme : CollectStrategy.values()) {
       A finalAccum = scheme.result(collector, inputs);
       if (collector.characteristics().contains(Collector.Characteristics.IDENTITY_FINISH)) {
